@@ -1,0 +1,3 @@
+768f8d8d8fe6df8223499aa2bdbcc24c77f28352b372ba41e78be2ae14c78ef0  net-merge-windows-amd64.zip
+534ce9683a44354e17659de532f712adc319c98563ac6f14a6f4c1799e4ad5bd  net-merge-linux-amd64.tar.gz
+f786ddc14a47b1547b0668b1d8cfc8ece1e198882980fda2ff5dca58f4db6419  net-merge-linux-arm64.tar.gz
